@@ -29,7 +29,7 @@ I'm exploring programming and development. I enjoy learning new concepts, experi
 
 ---
 
-🤝 Connect With Me
+<h3 align="center">🤝 Connect With Me</h3>
 
 <p align="center">
   <a href="mailto:punitnehete1311@gmail.com">
